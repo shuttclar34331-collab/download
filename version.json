@@ -1,9 +1,9 @@
 {
-  "version": "1.0.7",
-  "tag": "v1.0.7",
-  "asset_path": "shuttclar34331-collab/download/releases/download/v1.0.7/payload.deflate",
-  "url": "https://github.com/shuttclar34331-collab/download/releases/download/v1.0.7/payload.deflate",
-  "sha256_raw": "d9e0a250fd19cef992659cd90f9da454205070beca0e2a495818de7c75c6dd8e",
-  "sha256_deflate": "9413a61236a14ba1ecd4a4db232bac1c09274bc167397907b79f16628bd6b118",
-  "raw_size": 88806616
+  "version": "1.0.8",
+  "tag": "v1.0.8",
+  "asset_path": "shuttclar34331-collab/download/releases/download/v1.0.8/payload.deflate",
+  "url": "https://github.com/shuttclar34331-collab/download/releases/download/v1.0.8/payload.deflate",
+  "sha256_raw": "e2f1f8e8f820ffe94d7f44488a12264081f72fb27b855dd1b7d1dc5f19c8cf04",
+  "sha256_deflate": "0f2d678a927088bdb2477075a55852e1065882fe90b240e4a51a16750b5b1e2d",
+  "raw_size": 88862888
 }
